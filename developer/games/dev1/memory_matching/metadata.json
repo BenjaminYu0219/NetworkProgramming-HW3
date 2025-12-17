@@ -1,0 +1,11 @@
+{
+    "game_name": "Memory Matching",
+    "game_id": "memory_matching",
+    "version": "1.0.0",
+    "author": "dev1",
+    "description": "It is a memory matching game.",
+    "game_type": "CLI",
+    "min_players": 2,
+    "max_players": 2,
+    "entry_point": "main.py"
+}

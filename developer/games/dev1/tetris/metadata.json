@@ -1,0 +1,11 @@
+{
+    "game_name": "Tetris",
+    "game_id": "tetris",
+    "version": "1.0.0",
+    "author": "dev1",
+    "description": "It is a tetris game.",
+    "game_type": "GUI",
+    "min_players": 2,
+    "max_players": 2,
+    "entry_point": "main.py"
+}

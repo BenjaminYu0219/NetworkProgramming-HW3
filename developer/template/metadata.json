@@ -1,0 +1,10 @@
+{
+    "game_name": "ExampleGame",
+    "version": "1.0.0",
+    "author": "ExampleAuthor",
+    "description": "Description here",
+    "game_type": "CLI",
+    "min_players": 2,
+    "max_players": 2,
+    "entry_point": "main.py"
+}

@@ -19,13 +19,13 @@ pip install -r requirements.txt
 ## 執行方式
 - 啟動伺服器（可帶入要綁定的 host/port）  
   ```
-  python -m server.server [--dev-port {dev-port}] [--lobby-port {lobby-port}]
+  python -m server.server --dev-port {dev-port} --lobby-port {lobby-port}
   ```
-- 開發者端（指定要連線的 server host）  
+- 開發者端（指定要連線的 server host/port，host 需為 server 的 IP、port 需為 server 的 dev-port）  
   ```
-  python -m developer.developer_client --host {host}
+  python -m developer.developer_client --host {host} --port {dev-port}
   ```
-- 玩家端（指定 server host，`--local-ip` 可填本機可被對手連線的 IP）  
+- 玩家端（指定要連線的 server host/port，host 需為 server 的 IP、port 需為 server 的 lobby-port，`--local-ip` 可選填本機可被對手連線的 IP）  
   ```
-  python -m player.lobby_client --host {host} [--local-ip {local-ip-for-game-connection}]
+  python -m player.lobby_client --host {host} --port {lobby-port} [--local-ip {local-ip-for-game-connection}]
   ```

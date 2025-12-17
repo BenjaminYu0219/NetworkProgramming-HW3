@@ -19,7 +19,7 @@ pip install -r requirements.txt
 ## 執行方式
 - 啟動伺服器（可帶入要綁定的 host/port）  
   ```
-  python -m server.server --host {host} --port {port}
+  python -m server.server [--dev-port {dev-port}] [--lobby-port {lobby-port}]
   ```
 - 開發者端（指定要連線的 server host）  
   ```
